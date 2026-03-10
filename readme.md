@@ -18,9 +18,10 @@ A browser-based 3D product viewer built with Three.js featuring interactive came
 - Vite
 
 ## Running Locally
-bash
+```bash
 npm install
 npm run dev
+```
 
 
 ## Concepts Demonstrated
